@@ -30,7 +30,7 @@ DOMAIN-SUFFIX,chengzhile.com
 
 # Custom
 DOMAIN-SUFFIX,speedtest.cn
-DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,appstorrent.ru
 DOMAIN-SUFFIX,ide-soft.com
 DOMAIN-SUFFIX,dx.doooong.top
+#DOMAIN-SUFFIX,linux.do
