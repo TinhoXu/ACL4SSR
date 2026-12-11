@@ -7,6 +7,7 @@ IP-CIDR,193.123.230.68/32,no-resolve
 
 # Mine
 DOMAIN-SUFFIX,r4s.tezuka.cc
+DOMAIN-SUFFIX,lovie.me
 
 # Subscribe Convert
 DOMAIN-SUFFIX,api.wcc.best
