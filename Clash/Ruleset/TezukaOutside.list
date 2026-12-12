@@ -7,6 +7,7 @@
 
 #DOMAIN-SUFFIX,linux.do
 #DOMAIN-SUFFIX,tezuka.cc
+#DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,speedtest.net
 DOMAIN-SUFFIX,maricopa.edu
-#DOMAIN-SUFFIX,fast.com
+DOMAIN-SUFFIX,oaistatic.com
